@@ -12,7 +12,7 @@ module counters #(
     output logic [WIDTH_INNER-1:0] value_inner,
     output logic [WIDTH_OUTER-1:0] value_outer
 );
-    wire overflow_inner;
+    logic overflow_inner;
     counter #(
         .MAX_COUNT (MAX_COUNT_INNER),
         .WIDTH (WIDTH_INNER)
